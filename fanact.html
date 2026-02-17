@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Fan Poll - F1 Scandals</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Formula 1: Big Scandals of the 21st Century</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="scandals.html">Major Scandals</a></li>
+          <li><a href="deepdive.html">Deep Dive</a></li>
+          <li><a href="resourcelinks.html">Resources</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="fanact.html">Fan Poll</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Fan Engagement: Rate the Scandals</h2>
+      <p>
+        We want to hear from you! Which scandal shocked you most? How angry did
+        it make you?
+      </p>
+
+      <!-- REQUIRED ELEMENTS  -->
+      <section>
+        <h3>Scandal Severity Poll</h3>
+
+        <!-- 
+        <LEGEND> ELEMENT: Provides a caption for the fieldset group, form accessibility. Used here to label the poll section. -->
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Choosethe Biggest Scandal</legend>
+
+            <!-- <SELECT> ELEMENT: Creates a dropdown menu -->
+            <label for="scandal">Select a scandal:</label>
+            <select id="scandal" name="scandal" required>
+              <!-- 
+                <REQUIRED> ATTRIBUTE: Makes this field mandatory before form submission. -->
+              <option value="">--Choose one--</option>
+              <option value="2005-us">
+                2005 United States GP (Tyre Boycott)
+              </option>
+              <option value="2007-spygate">2007 Spygate ($100M Fine)</option>
+              <option value="2022-saudi">2022 Saudi GP (Missile Strike)</option>
+              <option value="2023-vegas">
+                2023 Las Vegas GP (Drain Cover Chaos)
+              </option>
+            </select>
+
+            <!-- 
+            <MAX> ATTRIBUTE: Limits the numeric input to a maximum value. To cap the "anger level" at 10.-->
+            <label for="anger"
+              >On a scale of 1-10, how angry did this make you?</label
+            >
+            <input
+              type="number"
+              id="anger"
+              name="anger"
+              min="1"
+              max="10"
+              value="5"
+            />
+
+            <!-- 
+              <TRANSLATE> ATTRIBUTE>: Prevents translation services from translating this specific text. We use it on a branded phrase to keep it exact.-->
+            <p translate="no">#F1Scandals #Controversy</p>
+
+            <!-- 
+              <PROGRESS> ELEMENT: Displays a visual progress bar. Shows how close we are to "completing" our coverage of scandals-->
+            <label>
+              How close are we to covering all the scandals?
+              <progress value="80" max="100">80%</progress>
+            </label>
+            <p>More coming soon!</p>
+
+            <!-- Submit button, doesnt go anywhere yet -->
+            <button type="submit">Submit Vote</button>
+          </fieldset>
+        </form>
+      </section>
+
+      <section>
+        <h3>Tell Us More</h3>
+        <p>
+          What other F1 scandals should we cover? Let us know at
+          <a href="mailto:F1scandal@aol.com">F1scandal@aol.com</a>
+          <!-- not real email-->
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 F1: Scandalous Archives</p>
+    </footer>
+  </body>
+</html>
