@@ -23,7 +23,7 @@ h5,
 h6 {
   color: #4a4a4a;
   font-family: "Oswald", sans-serif;
-  font-weight: 700; /* bold by default, can be overridden individually */
+  font-weight: 700; /* bold by  default, can be overridden individually */
   line-height: 1.2;
 }
 
